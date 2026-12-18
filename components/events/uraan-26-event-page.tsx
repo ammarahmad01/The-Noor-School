@@ -603,6 +603,7 @@ export default function Uraan26EventPage() {
                       alt={highlight.alt}
                       fill
                       sizes="(min-width: 768px) 25vw, 100vw"
+                      quality={70}
                       className="object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105"
                     />
                   </div>
@@ -629,6 +630,7 @@ export default function Uraan26EventPage() {
                     alt="Students present their science exhibition projects"
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
+                    quality={70}
                     className="object-cover"
                   />
                 </div>
@@ -638,6 +640,7 @@ export default function Uraan26EventPage() {
                     alt="A student stands beside a science model"
                     fill
                     sizes="(min-width: 1024px) 25vw, 50vw"
+                    quality={70}
                     className="object-cover"
                   />
                 </div>
@@ -647,6 +650,7 @@ export default function Uraan26EventPage() {
                     alt="A colorful model created for the science exhibition"
                     fill
                     sizes="(min-width: 1024px) 25vw, 50vw"
+                    quality={70}
                     className="object-cover"
                   />
                 </div>
@@ -722,6 +726,7 @@ export default function Uraan26EventPage() {
                     alt={photo.alt}
                     fill
                     sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    quality={70}
                     className="object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105"
                   />
                   <span className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-70 motion-safe:transition-opacity motion-safe:group-hover:opacity-100" />
@@ -794,6 +799,7 @@ export default function Uraan26EventPage() {
           alt="Students perform together at URAAN ’26"
           fill
           sizes="100vw"
+          quality={70}
           className="-z-20 object-cover object-center"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-blue-950/95 via-blue-950/85 to-blue-950/60" />
