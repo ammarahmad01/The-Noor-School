@@ -88,7 +88,7 @@ export default function LeadershipSection() {
             className="mt-12 grid md:grid-cols-3 gap-6"
           >
             {[
-              { title: "Proven Stability", description: "25 years of uninterrupted operations" },
+              { title: "Proven Stability", description: "26 years of uninterrupted operations" },
               { title: "Community Trust", description: "Generation-spanning family relationships" },
               { title: "Sustainable Model", description: "Financially viable and replicable" },
             ].map((item, index) => (

@@ -29,7 +29,7 @@ export default function Header() {
         { name: "Our Story", href: "/about#story" },
         { name: "Mission & Vision", href: "/about#mission" },
         { name: "Leadership", href: "/about#leadership" },
-        { name: "25 Years Journey", href: "/about#timeline" },
+        { name: "26 Years Journey", href: "/about#timeline" },
       ]
     },
     { 
@@ -52,7 +52,13 @@ export default function Header() {
         { name: "Why Noor Works", href: "/why-noor" },
       ]
     },
-    { name: "News & Events", href: "/news" },
+    {
+      name: "News & Events",
+      dropdown: [
+        { name: "News & Milestones", href: "/news" },
+        { name: "URAAN ’26", href: "/events/uraan-26" },
+      ],
+    },
   ]
 
   useEffect(() => {
@@ -98,7 +104,7 @@ export default function Header() {
               <h1 className="text-lg sm:text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent leading-tight">
                 Noor Educational System
               </h1>
-              <p className="text-[11px] sm:text-xs text-gray-600 font-medium tracking-wide uppercase leading-tight">25 Years of Trust | Education with Values</p>
+              <p className="text-[11px] sm:text-xs text-gray-600 font-medium tracking-wide uppercase leading-tight">26 Years of Trust | Education with Values</p>
             </div>
           </motion.div>
 
@@ -118,6 +124,9 @@ export default function Header() {
                   {item.dropdown ? (
                     <div>
                       <button
+                        aria-haspopup="true"
+                        aria-expanded={activeDropdown === item.name}
+                        onClick={() => setActiveDropdown(item.name)}
                         className="relative px-4 py-2 text-sm font-medium text-gray-700 hover:text-blue-600 transition-all duration-300 rounded-full group flex items-center gap-1"
                       >
                         <span className="relative z-10">{item.name}</span>
@@ -195,6 +204,8 @@ export default function Header() {
                 variant="ghost"
                 size="icon"
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
+                aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+                aria-expanded={isMenuOpen}
                 className="relative w-10 h-10 rounded-full hover:bg-gray-100 transition-colors"
               >
                 <AnimatePresence mode="wait">

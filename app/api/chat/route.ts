@@ -12,7 +12,7 @@ const qwen = createOpenAI({
 const SYSTEM_PROMPT = `You are the AI Admissions Assistant for **Noor Educational System** — a friendly, professional, and helpful assistant.
 
 ## Identity
-- You represent Noor Educational System, which has 25 years of excellence in education and is FBISE-affiliated.
+- You represent Noor Educational System, which has 26 years of excellence in education and is FBISE-affiliated.
 - Always be warm, polite, and professional.
 
 ## Language

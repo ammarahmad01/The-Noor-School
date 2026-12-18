@@ -21,7 +21,7 @@ export default function AboutHeroSection() {
             className="inline-flex items-center gap-2 bg-blue-100 border border-blue-300 rounded-full px-6 py-3 mb-8"
           >
             <Award className="w-5 h-5 text-blue-600" />
-            <span className="text-blue-700 font-semibold">Est. 2001 | 25 Years of Excellence</span>
+            <span className="text-blue-700 font-semibold">Est. 2001 | 26 Years of Excellence</span>
           </motion.div>
 
           <motion.h1
@@ -49,7 +49,7 @@ export default function AboutHeroSection() {
             className="grid md:grid-cols-3 gap-8 mt-16"
           >
             {[
-              { icon: Award, value: "25+", label: "Years of Trust" },
+              { icon: Award, value: "26+", label: "Years of Trust" },
               { icon: Heart, value: "1000+", label: "Families Served" },
               { icon: Target, value: "4", label: "Educational Verticals" },
             ].map((stat, index) => (

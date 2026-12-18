@@ -8,14 +8,14 @@ export default function ProvenModelSection() {
   const proofPoints = [
     {
       icon: Calendar,
-      title: "25 Years of Continuity",
+      title: "26 Years of Continuity",
       description: "Uninterrupted operations since 2001. We've weathered economic cycles, policy changes, and market shifts — proving resilience and sustainability.",
-      data: ["Founded: 2001", "Still growing: 2026", "Zero closure periods"],
+      data: ["Founded: 2001", "Still growing: 2027", "Zero closure periods"],
     },
     {
       icon: DollarSign,
       title: "Affordable Fee Model",
-      description: "Average PKR 3,000/month fees make quality education accessible while ensuring financial sustainability. Proven demand at this price point for 25 years.",
+      description: "Average PKR 3,000/month fees make quality education accessible while ensuring financial sustainability. Proven demand at this price point for 26 years.",
       data: ["Affordable pricing", "High affordability", "Sustainable margins"],
     },
     {
@@ -45,7 +45,7 @@ export default function ProvenModelSection() {
   ]
 
   const stats = [
-    { icon: Calendar, label: "Years of Proven Operations", value: "25" },
+    { icon: Calendar, label: "Years of Proven Operations", value: "26" },
     { icon: Users, label: "Families Served", value: "1000+", suffix: "" },
     { icon: TrendingUp, label: "Student Retention", value: "High" },
     { icon: Shield, label: "Regulatory Compliance", value: "100%", suffix: "" },
@@ -65,7 +65,7 @@ export default function ProvenModelSection() {
             The Proven Model
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Not a startup. Not an experiment. Noor is a battle-tested education model with 25 years of data backing its success.
+            Not a startup. Not an experiment. Noor is a battle-tested education model with 26 years of data backing its success.
           </p>
         </motion.div>
 

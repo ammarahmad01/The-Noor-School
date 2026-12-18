@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import { InstitutionCard } from "@/components/ui/institution-card"
-import { GraduationCap, Baby, Users, BookOpen, Building2 } from "lucide-react"
+import { GraduationCap, Baby, Users, BookOpen } from "lucide-react"
 
 export default function FocusAreasSection() {
   const focusAreas = [
@@ -14,7 +14,7 @@ export default function FocusAreasSection() {
       gradient: "bg-gradient-to-br from-blue-500 to-blue-600",
       stats: [
         { label: "Students", value: "300+" },
-        { label: "Years", value: "25" },
+        { label: "Years", value: "26" },
       ],
     },
     {
@@ -84,19 +84,6 @@ export default function FocusAreasSection() {
           ))}
         </div>
 
-        {/* Future Expansion Note */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.5 }}
-          className="mt-12 text-center"
-        >
-          <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-6 py-3">
-            <Building2 className="w-5 h-5 text-blue-600" />
-            <span className="text-blue-700 font-medium">Future campuses and programs coming soon</span>
-          </div>
-        </motion.div>
       </div>
     </section>
   )

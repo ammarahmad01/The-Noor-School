@@ -7,7 +7,7 @@ import ContactSection from "@/components/contact-section"
 
 export const metadata: Metadata = {
   title: "Investor Overview | Noor Educational System",
-  description: "Vision 2026-2030: Growth opportunities, governance, and sustainability in Pakistan's education sector.",
+  description: "Vision 2027-2030: Growth opportunities, governance, and sustainability in Pakistan's education sector.",
 }
 
 export default function InvestorsPage() {

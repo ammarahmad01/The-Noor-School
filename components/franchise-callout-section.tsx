@@ -33,7 +33,7 @@ export default function FranchiseCalloutSection() {
             </h2>
             
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8 leading-relaxed">
-              Partner with a proven education model. 25 years of success, comprehensive support, and a mission that matters.
+              Partner with a proven education model. 26 years of success, comprehensive support, and a mission that matters.
             </p>
           </motion.div>
 
@@ -48,7 +48,7 @@ export default function FranchiseCalloutSection() {
               {
                 icon: TrendingUp,
                 title: "Proven Model",
-                description: "25+ years of operational excellence and trusted brand recognition",
+                description: "26+ years of operational excellence and trusted brand recognition",
               },
               {
                 icon: Building2,

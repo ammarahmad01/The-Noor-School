@@ -19,7 +19,7 @@ export default function AchievementsSection() {
       category: "Community Recognition",
       icon: Star,
       items: [
-        "25 years of continuous operations and growth",
+        "26 years of continuous operations and growth",
         "Trusted by 1000+ families across generations",
         "High parent satisfaction and referral rates",
         "Active alumni network contributing to society",
@@ -38,7 +38,7 @@ export default function AchievementsSection() {
   ]
 
   const stats = [
-    { icon: Award, label: "Years of Excellence", value: "25" },
+    { icon: Award, label: "Years of Excellence", value: "26" },
     { icon: Target, label: "Pass Rate", value: "100%", suffix: "" },
     { icon: TrendingUp, label: "A/A+ Grades", value: "95%", suffix: "" },
     { icon: Star, label: "Parent Satisfaction", value: "High" },

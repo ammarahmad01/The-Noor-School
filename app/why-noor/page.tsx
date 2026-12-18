@@ -7,7 +7,7 @@ import ContactSection from "@/components/contact-section"
 
 export const metadata: Metadata = {
   title: "Why Noor Works | Investor Logic",
-  description: "Data-driven evidence of Noor's proven model: 25 years, affordable fees, strong demand, and scalable framework.",
+  description: "Data-driven evidence of Noor's proven model: 26 years, affordable fees, strong demand, and scalable framework.",
 }
 
 export default function WhyNoorPage() {

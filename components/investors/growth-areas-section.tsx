@@ -36,7 +36,7 @@ export default function GrowthAreasSection() {
     {
       icon: Shield,
       title: "Low-Risk Profile",
-      description: "25-year track record, proven model, and strong community trust minimize execution risk.",
+      description: "26-year track record, proven model, and strong community trust minimize execution risk.",
     },
     {
       icon: DollarSign,

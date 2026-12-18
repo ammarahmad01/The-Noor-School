@@ -53,7 +53,7 @@ export default function TimelineSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Our 25-Year Journey
+            Our 26-Year Journey
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             From humble beginnings to a comprehensive educational system — every milestone represents our commitment to excellence and values.

@@ -28,8 +28,8 @@ export default function VideoHighlightsSection() {
     {
       type: "youtube",
       src: "https://www.youtube.com/embed/LUyn_T2bG-Y?si=iqCRFg541Nvyzfms",
-      title: "Admissions Open 2026 - Join the Noor Family",
-      description: "Discover why families trust Noor Educational System. Admissions are now open for Session 2026.",
+      title: "Admissions Campaign 2026 - Join the Noor Family",
+      description: "A look back at the 2026 admissions campaign and why families trust Noor Educational System.",
     },
     {
       type: "youtube",
@@ -177,7 +177,7 @@ export default function VideoHighlightsSection() {
               Facebook
             </motion.a>
             <motion.a
-              href="https://youtube.com/@netmedia9897?si=7QlcenCKyZ0Ju6ln" // Replace with actual social links
+              href="https://www.youtube.com/@NOOREducationalSystem"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05, y: -2 }}

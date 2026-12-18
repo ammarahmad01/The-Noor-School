@@ -51,11 +51,11 @@ export default function AdmissionsSection() {
               transition={{ duration: 0.5 }}
               className="inline-block bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-full font-bold text-lg mb-4 shadow-lg"
             >
-              🎓 Admissions Open – Session 2026
+              🎓 Admissions Open – Session 2027
             </motion.div>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Begin Your Child's Journey with Noor</h2>
             <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              Join a trusted education community with 25 years of excellence. Balanced curriculum, values-driven approach, and ECE-focused foundation for lifelong success.
+              Join a trusted education community with 26 years of excellence. Balanced curriculum, values-driven approach, and ECE-focused foundation for lifelong success.
             </p>
           </div>
         </FadeIn>
@@ -180,7 +180,7 @@ export default function AdmissionsSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.5 }}
             >
-              Limited seats available for Session 2026 – apply early to secure your child's place.
+              Limited seats available for Session 2027 – apply early to secure your child's place.
             </motion.p>
           </motion.div>
         </FadeIn>

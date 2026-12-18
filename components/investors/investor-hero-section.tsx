@@ -38,7 +38,7 @@ export default function InvestorHeroSection() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-xl md:text-2xl text-blue-100 mb-12 leading-relaxed"
           >
-            Vision 2026-2030: Scaling a proven education model across Pakistan. Impact meets sustainability.
+            Vision 2027-2030: Scaling a proven education model across Pakistan. Impact meets sustainability.
           </motion.p>
 
           <motion.div
@@ -48,7 +48,7 @@ export default function InvestorHeroSection() {
             className="grid md:grid-cols-3 gap-6"
           >
             {[
-              { label: "Years Proven", value: "25+" },
+              { label: "Years Proven", value: "26+" },
               { label: "Market Demand", value: "High" },
               { label: "Scalability", value: "Ready" },
             ].map((stat, index) => (

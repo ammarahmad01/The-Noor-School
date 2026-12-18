@@ -8,7 +8,7 @@ export default function PartnerBenefitsSection() {
     {
       icon: Award,
       title: "Established Brand",
-      description: "Leverage 25 years of trust, reputation, and community goodwill. Start with a recognized name, not from scratch.",
+      description: "Leverage 26 years of trust, reputation, and community goodwill. Start with a recognized name, not from scratch.",
     },
     {
       icon: BookOpen,

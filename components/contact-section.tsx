@@ -299,13 +299,13 @@ export default function ContactSection() {
               </motion.div>
               <div className="w-full h-96 rounded-lg overflow-hidden mb-4">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1046.9625742320645!2d73.03181797585059!3d33.581976130197965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df93844fc7d701%3A0xf83a4c1b3e422d5a!2sAnwar%20St%2C%20Rawalpindi%2C%2046000%2C%20Pakistan!5e0!3m2!1sen!2s!4v1752229664014!5m2!1sen!2s"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.902722322713!2d73.0322946!3d33.581874899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x49d689f84ccff2c1%3A0xe5fd2a44c889439b!2sNoor%20School!5e0!3m2!1sen!2s!4v1797575047966!5m2!1sen!2s"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  referrerPolicy="strict-origin-when-cross-origin"
                 ></iframe>
               </div>
               <p className="text-sm text-gray-400 mt-2">Anwar Street, Main Tench Bhatta Road, Rawalpindi Cantt, Pakistan</p>

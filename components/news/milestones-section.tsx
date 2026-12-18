@@ -9,7 +9,7 @@ export default function MilestonesSection() {
       icon: Award,
       year: "2026",
       title: "Silver Jubilee Celebration",
-      description: "Celebrating 25 years of educational excellence with community events, alumni gatherings, and special recognition ceremonies throughout the year.",
+      description: "Marked 25 years of educational excellence with community events, alumni gatherings, and special recognition ceremonies throughout the year.",
       image: "🎉",
     },
     {

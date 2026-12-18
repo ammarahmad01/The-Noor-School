@@ -48,7 +48,7 @@ export default function WhyNoorHeroSection() {
             className="grid md:grid-cols-3 gap-6"
           >
             {[
-              { label: "Years Operational", value: "25+" },
+              { label: "Years Operational", value: "26+" },
               { label: "Avg Monthly Fee", value: "PKR 3K" },
               { label: "Student Retention", value: "High" },
             ].map((stat, index) => (

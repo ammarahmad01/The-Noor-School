@@ -15,7 +15,7 @@ export default function VisionSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Vision 2026-2030
+            Vision 2027-2030
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             A clear roadmap for sustainable growth and nationwide impact.
@@ -54,7 +54,7 @@ export default function VisionSection() {
         {/* Timeline Milestones */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
           {[
-            { year: "2026", milestone: "Silver Jubilee & Launch", description: "Celebrate 25 years. Launch franchise program." },
+            { year: "2026", milestone: "Silver Jubilee", description: "Marked 25 years since Noor's founding in 2001." },
             { year: "2027", milestone: "First Franchise Campuses", description: "3-5 franchise partners operational in new cities." },
             { year: "2028", milestone: "Digital Expansion", description: "Launch online learning platform and digital content." },
             { year: "2030", milestone: "10+ Campuses Nationwide", description: "Established presence in major Pakistani cities." },

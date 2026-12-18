@@ -32,22 +32,22 @@ export default function SilverJubileeSection() {
                 className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-3 mb-6"
               >
                 <Award className="w-6 h-6 text-yellow-300" />
-                <span className="text-lg font-semibold">Silver Jubilee Celebration</span>
+                <span className="text-lg font-semibold">Silver Jubilee Legacy</span>
               </motion.div>
 
               <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-                25 Years of Educational Excellence
+                Celebrating 25 Years of Educational Excellence
               </h2>
               
               <p className="text-xl text-blue-100 mb-8 leading-relaxed">
-                From a small initiative in 2001 to a comprehensive educational system today — Noor has remained committed to values-driven education, affordability, and community trust.
+                In 2026, Noor marked 25 years since its founding in 2001. Now in its 26th year, Noor remains committed to values-driven education, affordability, and community trust.
               </p>
 
               <div className="space-y-4">
                 {[
                   { icon: Trophy, text: "Thousands of successful graduates contributing to society" },
                   { icon: Sparkles, text: "Consistent academic excellence and character development" },
-                  { icon: Calendar, text: "A quarter-century of unwavering commitment to quality education" },
+                  { icon: Calendar, text: "More than a quarter-century of commitment to quality education" },
                 ].map((item, index) => (
                   <motion.div
                     key={index}

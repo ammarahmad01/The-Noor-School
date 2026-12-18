@@ -8,7 +8,7 @@ import ContactSection from "@/components/contact-section"
 
 export const metadata: Metadata = {
   title: "About Noor Educational System | Our Story",
-  description: "Learn about Noor Educational System's 25-year journey, mission, vision, and leadership committed to values-driven education.",
+  description: "Learn about Noor Educational System's 26-year journey, mission, vision, and leadership committed to values-driven education.",
 }
 
 export default function AboutPage() {

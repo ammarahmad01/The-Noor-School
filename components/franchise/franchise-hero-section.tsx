@@ -48,7 +48,7 @@ export default function FranchiseHeroSection() {
             className="grid md:grid-cols-3 gap-6"
           >
             {[
-              { label: "Years Proven", value: "25+" },
+              { label: "Years Proven", value: "26+" },
               { label: "Replicable Model", value: "Yes" },
               { label: "Full Support", value: "Included" },
             ].map((stat, index) => (
